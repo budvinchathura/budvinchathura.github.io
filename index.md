@@ -66,6 +66,9 @@ operators which can be compressed using smaller width integers. We prove that
 the compression is net positive for the low polynomial order FEM use cases. Optimized SpMV
 using this new encoding achieves up to <b>1.7x speedup over SOTA SpMV kernels on NVIDIA
 GPUs</b> and up to <b>2x speedup on Intel MKL on x86 CPU</b>.<br/>
+<a href="pdf/clasp-poster.pdf" target="_blank" rel="noopener noreferrer">Poster</a>&nbsp;
+<a href="pdf/clasp-preprint.pdf" target="_blank" rel="noopener noreferrer">Preprint</a>
+<br/>
 <small>Accepted to the Student Research Competition at the 2026 International
 Conference for High Performance Computing, Networking, Storage and Analysis (SC '26)<br/>
 Full paper pending review.
