@@ -13,3 +13,11 @@ plugins:
 - jekyll-feed
 - jekyll-sitemap
 google_analytics: "G-6T8QFX3TRN" # Google Analytics 4 measurement ID (only loaded in production)
+
+collections:
+  research:
+    output: true
+    permalink: /research/:name/
+
+kramdown:
+  math_engine: null # leave $...$ to KaTeX auto-render in the browser (see _layouts/default.html)

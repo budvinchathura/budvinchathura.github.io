@@ -61,3 +61,26 @@ screen and (min-width: 960px) {
 section h1[id] {
     scroll-margin-top: 20px;
 }
+
+.research-tags span {
+    display: inline-block;
+    margin: 0 6px 6px 0;
+    padding: 2px 8px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    font-size: 12px;
+    color: #727272;
+}
+
+.research-links a {
+    margin-right: 14px;
+}
+
+section pre {
+    overflow-x: auto;
+}
+
+section img {
+    max-width: 100%;
+    height: auto;
+}

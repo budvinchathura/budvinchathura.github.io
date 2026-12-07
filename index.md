@@ -54,7 +54,8 @@ on different hardware backends (NVIDIA GPU, AMD GPU, x86 CPU, ARM CPU). This
 framework is planned to support multivariable, multiphysics scenarios where
 the domain experts can quickly and efficiently test new physics models.
 <br/>
-<small>Ongoing work</small>
+<a href="/research/finch-v2/">Project page &rarr;</a>
+&nbsp;
 
 ## Index Compression for Finite Element SpMV
 While all of the literature on optimizing the Sparse Matrix-Vector Multiplication

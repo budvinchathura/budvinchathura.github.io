@@ -1,0 +1,20 @@
+---
+layout: default
+---
+<p><a href="{{ "/#research" | relative_url }}">&larr; Back to research</a></p>
+
+<h1>{{ page.title }}</h1>
+{% if page.summary %}<p><em>{{ page.summary }}</em></p>{% endif %}
+
+{% if page.tags %}
+<p class="research-tags">{% for tag in page.tags %}<span>{{ tag }}</span>{% endfor %}</p>
+{% endif %}
+
+{% if page.github or page.paper %}
+<p class="research-links">
+  {% if page.github %}<a href="{{ page.github }}" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>{% endif %}
+  {% if page.paper %}<a href="{{ page.paper }}" target="_blank" rel="noopener noreferrer"><i class="ai ai-acm"></i> Paper</a>{% endif %}
+</p>
+{% endif %}
+
+{{ content }}
